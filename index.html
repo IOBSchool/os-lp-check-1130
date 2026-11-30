@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>「オーガニックって、何が違うんですか？」</title>
+<meta name="description" content="オーガニックを大切にする気持ちも、選んでいる理由も、自分の中にはある。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="「オーガニックって、何が違うんですか？」">
+<meta property="og:description" content="オーガニックを大切にする気持ちも、選んでいる理由も、自分の中にはある。">
+<meta property="og:url" content="https://iobschool.github.io/os-lp-check-1130/">
+<meta property="og:image" content="https://iobschool.github.io/os-lp-check-1130/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Old+Mincho:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --o:#f26b3b; --o-deep:#c2461a; --ink:#4a2f20; --ink-soft:#6e5240; --dark:#2b1d14;
+  --cream:#f7f4ec; --white:#ffffff; --line:#e3d8c4; --hl:#ffe066;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans JP","Hiragino Sans",sans-serif;color:var(--ink);background:var(--white);font-size:16px;line-height:1.95;letter-spacing:.03em;-webkit-font-smoothing:antialiased;line-break:strict;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.mincho,h1,h2,h3,h4{font-family:"Zen Old Mincho","Hiragino Mincho ProN",serif}
+.nw{display:inline-block}
+h1,h2,h3,h4{text-wrap:balance}
+section{padding:66px 0}
+.cream{background:var(--cream)}
+:where(.sec) p{margin:0 0 1.25em}
+b,strong{font-weight:700}
+.hl{background:linear-gradient(transparent 60%,var(--hl) 60%);font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.center{text-align:center}
+
+/* 見出し */
+h2{font-size:23px;font-weight:900;line-height:1.65;letter-spacing:.04em;text-align:center;margin:0 0 30px}
+h2::after{content:"";display:block;width:40px;height:3px;background:var(--o);margin:16px auto 0}
+h3{font-size:19px;font-weight:900;line-height:1.65}
+
+/* ===== FV ===== */
+.fv{background:radial-gradient(120% 80% at 80% 0%,#5a3d2a 0%,var(--dark) 62%);color:#fff;overflow:hidden;position:relative}
+.fv .ph{position:relative;height:158px;max-width:640px;margin:0 auto}
+.fv .ph img{position:absolute;right:0;top:0;width:215px;height:244px;object-fit:cover;object-position:46% 12%;filter:sepia(.55) saturate(.9) brightness(.92);-webkit-mask-image:radial-gradient(closest-side at 52% 44%,#000 55%,rgba(0,0,0,.65) 76%,transparent 100%);mask-image:radial-gradient(closest-side at 52% 44%,#000 55%,rgba(0,0,0,.65) 76%,transparent 100%)}
+.fv .wrap{position:relative;z-index:1;padding-bottom:28px}
+.fv h1{font-size:28px;font-weight:900;line-height:1.55;letter-spacing:.02em;margin:-8px 0 12px;text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.fv h1 span{display:block;white-space:nowrap}
+.fv h1 .q2 em{font-style:normal;background:var(--hl);color:var(--dark);text-shadow:none;padding:0 4px;margin-left:-4px;border-radius:3px}
+.fv .lead p{font-size:14px;line-height:1.75;margin:0 0 .55em;color:#f6eee3}
+.fv .for{border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28);padding:8px 0;margin:10px 0 8px;text-align:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:15px;line-height:1.75}
+.fv .desc{font-size:13px;line-height:1.75;text-align:center;color:#f6eee3;margin-bottom:10px}
+.fv .logo{z-index:2;position:absolute;left:20px;top:18px;width:124px;height:auto;margin:0;filter:brightness(0) invert(1);opacity:.95}
+.fv .company{font-size:12px;text-align:center;color:#eadfce;line-height:1.7}
+.fv .course{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:21px;text-align:center;margin:0 0 12px;letter-spacing:.06em}
+.btn{display:block;width:100%;max-width:440px;margin:0 auto;background:var(--o);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:16px;line-height:1.6;letter-spacing:.02em;padding:16px 10px;border-radius:999px;box-shadow:0 8px 20px rgba(194,70,26,.28)}
+.fv .btn{padding:13px 10px}
+.btn:focus-visible{outline:3px solid #0a6fb0;outline-offset:3px}
+
+/* 共感 */
+.scenes{list-style:none;margin:0 0 26px}
+.scenes li{display:flex;align-items:center;gap:14px;background:var(--cream);border-radius:14px;padding:14px 16px;margin-bottom:10px;font-size:15px;line-height:1.8}
+.scenes li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--o)}
+.scenes li span{flex:1;min-width:0}
+.bubble{position:relative;background:#fff;border:2px solid var(--o);border-radius:20px;padding:20px 16px;margin:0 0 34px;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:19px;line-height:1.85;text-align:center}
+.bubble::after{content:"";position:absolute;left:46px;bottom:-11px;width:18px;height:18px;background:#fff;border-right:2px solid var(--o);border-bottom:2px solid var(--o);transform:rotate(45deg)}
+.checks{list-style:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px 18px;margin:0 0 28px}
+.checks li{position:relative;padding:14px 0 14px 30px;border-bottom:1px dashed var(--line);font-size:15.5px;line-height:1.85}
+.checks li:last-child{border-bottom:0}
+.checks li::before{content:"";position:absolute;left:3px;top:22px;width:15px;height:8px;border-left:3px solid var(--o);border-bottom:3px solid var(--o);transform:rotate(-45deg)}
+.ask{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:20px;line-height:1.85;text-align:center}
+
+/* 解決 */
+.voice-q{background:#fff;border:1px solid var(--line);border-left:5px solid var(--o);border-radius:4px 14px 14px 4px;padding:16px 16px;margin:0 0 26px;font-size:15.5px;line-height:1.95}
+.decide{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:18px;text-align:center;line-height:1.9}
+.part{margin-top:52px}
+.part-h{font-size:19px;font-weight:900;line-height:1.65;margin:0 0 22px;padding:16px 16px 15px;background:var(--dark);color:#fff;border-radius:14px}
+.part-h .no{display:block;font-size:34px;line-height:1.2;color:#ff9a6e;letter-spacing:.04em;margin-bottom:4px}
+.lec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin:0 0 14px;line-height:1.75}
+.lec p{margin:0}
+.lec .name{font-weight:700;font-size:16px;color:var(--ink)}
+.lec .name + p{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:15px;line-height:1.85}
+.lec .name + .name{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.lec p + p:not(.name){margin-top:6px;font-size:15px;line-height:1.85}
+.qs{list-style:none;margin:0 0 22px}
+.qs li{display:flex;background:#fff;border-radius:999px 999px 999px 6px;border:1.5px solid var(--o);padding:11px 16px;margin-bottom:10px;font-weight:700;font-size:15px;line-height:1.75}
+.dot{color:var(--o);font-weight:700;flex:none}
+.qs li span:last-child{flex:1;min-width:0}
+.quote-book{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:17.5px;line-height:1.95;background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:18px 4px;margin:0 0 24px;text-align:center}
+table{width:100%;border-collapse:collapse}
+.tbl{background:#fff;border:1px solid var(--line);font-size:14px;line-height:1.75;letter-spacing:.01em}
+.tbl th,.tbl td{border:1px solid var(--line);padding:11px 10px;vertical-align:top;text-align:left}
+.tbl thead th{background:var(--dark);color:#fff;font-weight:700;font-size:13px;border-color:var(--dark);vertical-align:middle}
+.tbl tbody th{background:#fbf1e6;font-weight:700}
+.principle th:first-child{width:108px;padding-left:8px;padding-right:6px}
+.src{font-size:12.5px;line-height:1.8;color:var(--ink-soft);border-left:3px solid var(--line);padding-left:10px;margin:10px 0 26px !important}
+.titles{list-style:none;margin:0 0 24px}
+.titles li{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:14.5px;line-height:1.8}
+.titles li span:last-child{flex:1;min-width:0}
+
+/* 受講生3人 */
+.person{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0 0 26px;box-shadow:0 8px 24px rgba(74,47,32,.07)}
+.person header{background:var(--dark);color:#fff;padding:18px 18px 14px;text-align:center}
+.person header h3{font-size:22px;letter-spacing:.06em}
+.person header p{margin:4px 0 0;font-size:13px;line-height:1.75;color:#f0e5d5}
+.person .body{padding:6px 16px 18px}
+.person h4{display:table;font-family:"Noto Sans JP",sans-serif;font-size:12.5px;font-weight:700;color:var(--o-deep);border:1.5px solid var(--o);border-radius:999px;padding:2px 13px;margin:18px 0 10px;line-height:1.7}
+.person blockquote{background:var(--cream);border-radius:12px;padding:12px 14px;margin:0 0 10px;font-size:15px;line-height:1.95}
+.person blockquote.after{background:#fff;border:2px solid var(--o)}
+.person .say{margin:0 0 .7em;font-size:15px}
+.person .src{margin:14px 0 0 !important}
+.disclaimer{font-size:12.5px !important;color:var(--ink-soft);line-height:1.8;margin:0 !important}
+
+/* 講師 */
+.stage{width:100%;height:auto;aspect-ratio:1100/918;object-fit:cover;border-radius:16px;margin:0 0 28px}
+.root{background:var(--dark);color:#fff;border-radius:16px;padding:26px 14px;margin:30px 0;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:19px;line-height:1.9;text-align:center}
+.vision{border-left:4px solid var(--o);padding-left:16px;margin-top:28px}
+.profile{margin-top:46px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 18px 10px}
+.profile h3{text-align:center;margin-bottom:12px}
+.profile .pname{text-align:center;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:21px;margin:0}
+.profile .prole{text-align:center;font-size:13.5px;color:var(--ink-soft);margin:2px 0 12px}
+.profile ul{list-style:none}
+.profile li{display:flex;gap:4px;border-top:1px dotted #cdbfa6;padding:11px 0;font-size:14.5px;line-height:1.8}
+.profile li span:last-child{flex:1;min-width:0}
+
+/* 講座の中身 */
+.nums{text-align:center;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:17px;line-height:2.1;margin:0 0 6px}
+.nums em{font-style:normal;color:var(--o-deep);font-size:30px;font-weight:900;white-space:nowrap}
+.total{font-size:13.5px;letter-spacing:0}
+.total th,.total td{padding:11px 6px;text-align:center;vertical-align:middle;white-space:nowrap}
+.total tbody th{white-space:nowrap}
+.total tr.sum th,.total tr.sum td{background:#fde6da;font-weight:700}
+.chapter{margin:0 0 26px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.chapter .ch-head{background:var(--cream);padding:16px 14px 13px;text-align:center;border-bottom:2px solid var(--o)}
+.chapter h3{font-size:17px}
+.chapter .range{margin:2px 0 0;font-size:13.5px;color:var(--ink-soft);font-weight:700}
+.chapter ol{list-style:none;padding:2px 14px}
+.chapter li{display:flex;gap:11px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px;line-height:1.75}
+.chapter li:last-child{border-bottom:0}
+.chapter li .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--o);color:#fff;font-weight:700;font-size:13px;line-height:28px;text-align:center;letter-spacing:0}
+.chapter li .t{flex:1;min-width:0}
+.chapter li .t b{display:block}
+.chapter li .t small{font-size:13px;color:var(--ink-soft)}
+.sub-h{margin:46px 0 16px;text-align:center}
+.kv th{width:124px;font-size:13px;padding-left:8px;padding-right:6px}
+.kv thead th:last-child{width:auto}
+
+/* 受講料 */
+.pricebox{background:#fff;border:3px solid var(--o);border-radius:20px;padding:22px 16px 20px;text-align:center;margin:0 0 28px;box-shadow:0 10px 28px rgba(74,47,32,.08)}
+.pricebox .co{font-size:12px;color:var(--ink-soft);line-height:1.7;margin:0}
+.pricebox .cname{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:20px;margin:2px 0 12px}
+.price{margin:0 !important;border-top:1px solid var(--line);padding-top:12px;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:17px;line-height:1.6}
+.price .amt{display:block;font-size:36px;color:var(--o-deep);letter-spacing:.01em;white-space:nowrap}
+.price .amt small{font-size:17px}
+.label-h{font-size:17px;text-align:center;margin:0 0 12px}
+.methods-lead{font-family:"Zen Old Mincho",serif;font-weight:700;font-size:18px;text-align:center;line-height:1.85;margin:0 0 30px !important}
+.terms{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px 16px 8px;margin:0 0 28px}
+.terms ul{list-style:none}
+.terms li{display:flex;gap:4px;padding:10px 0;border-top:1px dotted #cdbfa6;font-size:14.5px;line-height:1.85}
+.terms li span:last-child{flex:1;min-width:0}
+.pay{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:26px 0 0;box-shadow:0 8px 24px rgba(74,47,32,.07)}
+.pay > h3{background:var(--dark);color:#fff;text-align:center;padding:15px 8px;font-size:18px}
+.pay .body{padding:4px 16px 22px}
+.pay h4{font-size:14px;color:var(--o-deep);margin:18px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.pay .body p{margin:0 0 .6em;font-size:15px;line-height:1.85}
+.pay .btn{margin-top:18px;font-size:15.5px}
+#price,#methods{scroll-margin-top:12px}
+
+/* FAQ */
+.faq{background:var(--cream);border-radius:16px;padding:18px 16px;margin:0 0 16px}
+.faq h3{display:flex;gap:4px;font-size:16.5px;line-height:1.75;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.faq h3 .qm{flex:none;color:var(--o-deep)}
+.faq h3 span:last-child{flex:1;min-width:0}
+.faq .a p{margin:0 0 .75em;font-size:15px;line-height:1.9}
+.faq .a p:last-child{margin-bottom:0}
+
+/* 結び */
+.closing{background:radial-gradient(130% 70% at 50% 0%,#5a3d2a 0%,var(--dark) 65%);color:#fff;text-align:center}
+.closing h2{font-size:22px}
+.closing .hl-dark{background:var(--hl);color:var(--dark);border-radius:3px;padding:0 4px;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.closing .sign{text-align:right;font-family:"Zen Old Mincho",serif;font-weight:700;font-size:18px;margin-top:6px}
+.closing .final{border-top:1px solid rgba(255,255,255,.3);margin-top:34px;padding-top:28px}
+.closing .final .cname{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:21px;margin:0 0 6px}
+.closing .final .price{border:0;padding:0;margin:0 0 18px !important}
+.closing .final .price .amt{color:#fff}
+.closing .final p{font-size:15px}
+.closing .final .btn{margin-top:10px}
+
+/* 特定商取引法に基づく表記 */
+.legal{padding:52px 0 60px;background:var(--cream)}
+.legal h2{font-size:18px;margin-bottom:22px}
+.legal table{background:#fff;font-size:13px;line-height:1.85;letter-spacing:.01em}
+.legal th,.legal td{display:block;text-align:left;border:1px solid var(--line);border-bottom:0;padding:8px 14px}
+.legal th{background:#fbf1e6;font-weight:700}
+.legal td{border-top:0;padding-bottom:12px}
+.legal tr:last-child td{border-bottom:1px solid var(--line)}
+.blank{display:inline-block;background:#ffd9d9;color:#8a1111;border:1.5px dashed #b42323;border-radius:4px;padding:0 6px;font-weight:700}
+@media (min-width:700px){
+  .legal th,.legal td{display:table-cell;border:1px solid var(--line);vertical-align:top;padding:10px 14px}
+  .legal th{width:12em}
+  .fv .ph{height:200px}
+}
+</style>
+</head>
+<body>
+
+<!-- (1) 冒頭 -->
+<header class="fv">
+  <img class="logo" src="img/logo.png" alt="Institut für Organic Business" width="600" height="130">
+  <div class="ph" role="img" aria-label="レムケなつこ"><img src="img/natsuko.jpg" alt="" width="760" height="950"></div>
+  <div class="wrap">
+    <h1><span class="q1">「オーガニックって、</span><span class="q2"><em>何が違うんですか？」</em></span></h1>
+    <div class="lead">
+      <p data-bx>オーガニックを大切にする気持ちも、選んでいる理由も、自分の中にはある。</p>
+      <p data-bx>でも、お客さまの質問に答えようとしたとき、言葉が出てこなかった。</p>
+      <p data-bx>聞かれたことに、根拠をもって、自分の言葉で答えられるようになりたい。</p>
+    </div>
+    <p class="for" data-bx>オーガニックを仕事や活動で<span class="nw">人に伝えている</span><span class="nw">あなたのための</span>学びです。</p>
+    <p class="desc" data-bx>原理から認証、社会との関わりまで、<span class="nw">全21講座の</span><span class="nw">オンライン動画講座</span>で学びます。</p>
+    <p class="company">Institut für Organic Business GmbH（IOB）</p>
+    <p class="course">オーガニック専門家コース</p>
+    <a class="btn" href="#price" data-cta="fv">受講料と支払い方法を見る</a>
+  </div>
+</header>
+
+<main>
+<!-- (2) 深い共感 -->
+<section class="sec">
+  <div class="wrap">
+    <h2>お客さまの質問に、<br>自分の言葉で<br>答えられるようになりたい</h2>
+    <ul class="scenes">
+      <li><span data-bx>お店で商品を紹介しているとき。</span></li>
+      <li><span data-bx>教室で生徒さんにオーガニックについて伝えているとき。</span></li>
+      <li><span data-bx>農作物をお客さまに<span class="nw">販売しているとき。</span></span></li>
+    </ul>
+    <p class="bubble">「オーガニックの認証には、<br><span class="hl">どんな意味があるんですか？」</span></p>
+    <p data-bx>お客さまから質問を受けたとき、どんな説明をすれば伝わるのかと考える。</p>
+    <p data-bx>相手が知りたいことに、きちんと答えたい。</p>
+    <p data-bx><b>学んだ知識を、お客さまとの会話に生かせるようになりたい。</b></p>
+    <ul class="checks">
+      <li data-bx>商品の違いを聞かれたら、<b>オーガニックが大切にしている考え方</b>から説明する。</li>
+      <li data-bx>認証マークについても、<br>その意味を伝える。</li>
+      <li data-bx>お客さまには、私との会話を通じてオーガニックについて<span class="nw">知ってもらいたい。</span></li>
+      <li data-bx>お客さまが自分で商品を選ぶときにも、その知識を役立ててくれたら嬉しい。</li>
+      <li data-bx>お客さまとの<b>信頼を育て</b>、自分の活動を応援してくれる人や<span class="nw">仲間との</span>ご縁も広げていきたい。</li>
+    </ul>
+    <p class="ask" data-bx>そのためには、<br>どのような知識を<span class="nw">学んだら</span><span class="nw">よいのでしょうか。</span></p>
+  </div>
+</section>
+
+<!-- (3) 解決 -->
+<section class="sec cream">
+  <div class="wrap">
+    <h2>「なぜ違うのか」を、<br>原理から考える</h2>
+    <p data-bx>インターネットや本で調べることも、大切な学びの方法です。</p>
+    <p data-bx>オーガニックコスメを扱う受講生の<span class="nw">H.M.さんは、</span>受講前のことをこう話しています。</p>
+    <blockquote class="voice-q" data-bx>「知識が独学やいろいろなところから<span class="nw">収集した</span>もので、<br><b>時にどれを信じてよいのか<br>わからないこともありました。」</b></blockquote>
+    <p data-bx>本コースでは、オーガニックの原理や定義、農法、認証などを体系的に学びます。</p>
+    <p class="decide" data-bx>お客さまからの質問に、<br><span class="hl">根拠をもって答える</span><span class="nw">ための</span>学びです。</p>
+    <p data-bx>ここからは、オーガニック専門家コースの講座内容と学習環境をご紹介します。</p>
+
+    <div class="part">
+      <h3 class="part-h"><span class="no">01</span> <span data-bx>お客さまの質問を、<br>オーガニックの原理や<br>定義から考える</span></h3>
+      <div class="lec"><p class="name">講座17「みんなの問いに<span class="nw">答えられる</span><span class="nw">専門家になる！」</span></p></div>
+      <p data-bx>講師のレムケなつこが、学校や法人、団体でオーガニックについて教える中で、よく受けた質問があります。</p>
+      <p data-bx>講座後のアンケートで、面白かったという声が多かった話題もあります。</p>
+      <p data-bx>講座17では、そうした話題から選んだ<b>7つのテーマ</b>を扱います。</p>
+      <p data-bx>その中には、次のような問いがあります。</p>
+      <ul class="qs">
+        <li><span class="dot">・</span><span data-bx>「有機って書いてあったら<span class="nw">信じていいの？」</span></span></li>
+        <li><span class="dot">・</span><span data-bx>「オーガニックは高い…」</span></li>
+        <li><span class="dot">・</span><span data-bx>「一番良い認証マークはどれ？」</span></li>
+      </ul>
+      <p data-bx>こうした問いについて考えるとき、オーガニックの原理や定義も説明の材料になります。</p>
+
+      <div class="lec"><p class="name">講座1「有機農業の原理」</p></div>
+      <p data-bx>IFOAMは2005年の総会で、4つの<span class="nw">「有機農業の原理」</span>を採択しました。</p>
+      <p data-bx>講師のレムケなつこは、著書でこの原理について次のように説明しています。</p>
+      <blockquote class="quote-book">「「有機農業の原理」とは、<br><span class="nw">規格などの</span><span class="nw">大元となる</span><br><span class="hl">「概念」のことです。」</span></blockquote>
+      <p data-bx>同じ著書で、レムケなつこは4つの原理を次のようなルールに言い換えています。</p>
+      <table class="tbl principle">
+        <thead><tr><th scope="col">有機農業の原理</th><th scope="col">著書での説明</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">健康の原理</th><td data-bx>健康のルール：<br>「人・動植物・地球の健康は、分けて考えてはいけない」</td></tr>
+          <tr><th scope="row">生態的原理</th><td data-bx>生態系のルール：<br>「農業の営みは自然に逆らうのではなく、自然に備わった力を活用する」</td></tr>
+          <tr><th scope="row">公正の原理</th><td data-bx>公正のルール：<br>「地球環境や生きとし生けるものすべてが平等に尊重され、自然体でいられる状態を守ろう」</td></tr>
+          <tr><th scope="row">配慮の原理</th><td data-bx>配慮のルール：<br>「予防原則に基づいて、すべての命の健康や幸福を脅かさず、皆がよりよく生きられる技術を使用する」</td></tr>
+        </tbody>
+      </table>
+      <p class="src">出典：レムケなつこ著<br>『社会のために生きたいあなたへ<br> <span class="nw">オーガニック入門書』</span><span class="nw">（2024年）</span></p>
+      <p data-bx>講座1では、オーガニックの定義と4つの原理について学びます。</p>
+      <p data-bx><span class="hl">オーガニックの定義から、製品の価値への理解を深める</span>講座です。</p>
+      <p data-bx>講座1の全6本の動画のうち、2本の題名をご紹介します。</p>
+      <ul class="titles">
+        <li><span class="dot">・</span><span data-bx>「世界のオーガニック定義<br>（前編：4つの原理と<br>「健康」「生態系」）」</span></li>
+        <li><span class="dot">・</span><span data-bx>「世界のオーガニック定義<br>（後編：「公正」「配慮」と<br>オーガニックの全体像）」</span></li>
+      </ul>
+      <p data-bx>本コースでは、こうした考え方に加え、<b>製品の作られ方や認証</b>についても学びます。</p>
+
+      <div class="lec">
+        <p class="name">講座2「オーガニック製品は<span class="nw">どう作られるのか</span><span class="nw">《前半》」</span></p>
+        <p data-bx>有機農業、有機畜産、有機加工、<span class="nw">表示方法などを</span>実践レベルで学びます。</p>
+      </div>
+      <div class="lec">
+        <p class="name">講座6「オーガニック製品は<span class="nw">どう作られるのか</span><span class="nw">《後半》」</span></p>
+        <p data-bx>オーガニック製品の生産や製造の過程と、それを規定する規格について学びます。</p>
+        <p data-bx>オーガニックと規格の歴史についても学びます。</p>
+      </div>
+      <div class="lec">
+        <p class="name">講座7「オーガニック認証①<br><span class="nw">（食品・繊維・</span><span class="nw">ホテル認証）」</span></p>
+        <p class="name">講座8「オーガニック認証②<br><span class="nw">（コスメ認証）」</span></p>
+        <p data-bx>食品や繊維、ホテル、コスメの認証について学びます。</p>
+      </div>
+      <div class="lec">
+        <p class="name">講座5「オーガニックコスメとは<span class="nw">《基礎》」</span></p>
+        <p data-bx>オーガニックコスメとは何かを学びます。</p>
+        <p data-bx>肌の構造や機能、一般のコスメとの違いについても学びます。</p>
+      </div>
+      <p data-bx>社会との関わりについては、次のような講座があります。</p>
+      <div class="lec">
+        <p data-bx><b>講座13「オーガニックと<span class="nw">SDGs」</span></b>、<b>講座14「オーガニックと<span class="nw">環境」</span></b>、<b>講座15「オーガニックと<span class="nw">エシカル生産・消費」</span></b>、<b>講座18「トゥルーコスト<span class="nw">アカウンティング」</span></b></p>
+      </div>
+    </div>
+
+    <div class="part">
+      <h3 class="part-h"><span class="no">02</span> <span data-bx>お客さまから受けた質問を、<br>次の学びにつなげる</span></h3>
+      <p data-bx>知識は、一度身につけたら終わりというものではありません。</p>
+      <p data-bx>仕事を続ける中で、新たな疑問が生まれることもあります。</p>
+      <p data-bx>あなたは、お客さまから質問を受けたあとに、<span class="hl">関連する講座を見直せます。</span></p>
+      <p data-bx>以前学んだ内容を、PDF資料で確認することもできます。</p>
+    </div>
+
+    <div class="part">
+      <h3 class="part-h"><span class="no">03</span> <span data-bx>学ぶ中で生まれた疑問を、<br><span class="nw">オンラインサロンに</span>投稿する</span></h3>
+      <p data-bx>動画の視聴期間中は、オンラインサロンで<span class="hl">自由に質問を投稿できます。</span></p>
+      <p data-bx>質問を書き込める内容は、動画講座、オーガニック全般、オーガニックに関わる事業などです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- (4) 受講生3人 -->
+<section class="sec">
+  <div class="wrap">
+    <h2>学んだ後、<br>仕事で伝える言葉や<br>学び方は<span class="nw">どう変わったのか</span></h2>
+    <p data-bx>オーガニック専門家コースを受講した3人をご紹介します。</p>
+    <p data-bx>受講する前に感じていたことと、学んだ後の変化をお読みください。</p>
+
+    <article class="person">
+      <header><h3>川田むつみさん</h3><p>オーガニックスーパー経営・取締役</p></header>
+      <div class="body">
+        <h4>受講前を振り返って</h4>
+        <blockquote data-bx>「お客様から「オーガニックって何ですか？」と尋ねられるたびに、<br>自信を持って答えることができず、<br>自分の無知さに直面…。」</blockquote>
+        <blockquote data-bx>「ネットや図書館を駆け回っても、<br>満足のいく答えは見つからず」</blockquote>
+        <h4>受講後の言葉</h4>
+        <blockquote class="after" data-bx>「ＩＯＢで学んだ、エビデンスに基づくオーガニックの知識は、食の<span class="nw">専門家として、</span>オーガニック商品を扱う<span class="nw">経営者として</span><span class="hl">ブレない「軸」となり、自信を与えてくれました。」</span></blockquote>
+        <blockquote class="after" data-bx>「いまでは社員たちにもＩＯＢでオーガニックを学んでもらっています。」</blockquote>
+        <p class="src">出典：レムケなつこの著書に掲載された<br>本人の体験談</p>
+      </div>
+    </article>
+
+    <article class="person">
+      <header><h3>H.M.さん</h3><p data-bx>ドイツ在住・欧州オーガニックコスメの<br>オンラインショップ運営、カウンセリング</p></header>
+      <div class="body">
+        <h4>このスクールを選んだ理由</h4>
+        <blockquote data-bx>「ショップ運営開始当初、ブランドを選定するにあたり、条件としてスキンケア効果はもちろんですが、<span class="nw">その他に</span><span class="nw">「動物実験はしない」</span><span class="nw">「環境保護の観点がある」</span>メーカーを選定したいと思いました。<br><br>しかし、その中で「肌を綺麗にしたい人にそのようなことは関係があるだろうか？」という意見をいただいたことがあり、やはり一般的にモノの選択にはまだまだ個人主義的な側面が強いということを実感しました。<br><br>しかしその後、<br>なつこさんのセミナーを受け、<br><b>「オーガニックは<br><span class="nw">生きとし生けるもの</span><span class="nw">みんなが</span><br>幸せになる仕組みである」</b><br>と学んだときに、自分の思いが後押しされたようで「これだ！」と思いました。」</blockquote>
+        <h4>受講前を振り返って</h4>
+        <blockquote data-bx>「オーガニックがなぜよいのか、<span class="nw">なんとなくは</span>わかっていても、いざ<span class="nw">プロとして</span>お客様に伝えるときに自信をもって伝えることができませんでした。」</blockquote>
+        <h4>受講後の言葉</h4>
+        <blockquote class="after" data-bx>「オーガニックコスメについては、ただオーガニック成分を配合したコスメ、お肌にやさしいコスメといった曖昧なものではなく、お肌の構造から科学的にその作用を学べるので、お客様にお話するときにも<span class="hl">説得力のあるトークができるようになりました。」</span></blockquote>
+        <p class="src">出典：公開中の受講生の声のページ</p>
+      </div>
+    </article>
+
+    <article class="person">
+      <header><h3>古谷栄樹さん</h3><p data-bx>愛媛で農業を営み、大阪で販売する生産者</p></header>
+      <div class="body">
+        <p class="say" style="margin-top:14px" data-bx>自然農なのか有機なのか、その違いは何かと、お客さまから質問を受けていました。</p>
+        <h4>受講前を振り返って</h4>
+        <blockquote data-bx>「明確に自分の中で答えがなかった。<br>何と答えたらいいのかなというところを悩んでた」</blockquote>
+        <h4>受講後の変化</h4>
+        <p class="say" data-bx>学ぶだけで終わらせず、学んだことをアウトプットする。</p>
+        <p class="say" data-bx>いろいろな人と会話をする。</p>
+        <p class="say" data-bx><span class="hl">そうした勉強の仕方が身についた</span>と話しています。</p>
+        <h4>受講後の言葉</h4>
+        <blockquote class="after" data-bx>「知識以外ではもう人の繋がりってのがもう何よりですね」</blockquote>
+        <p class="src">出典：IOBの受講生対談（YouTube）</p>
+      </div>
+    </article>
+
+    <p class="disclaimer" data-bx>本商品に示された表現や再現性には個人差があり、必ずしも利益や効果を保証したものではございません。</p>
+  </div>
+</section>
+
+<!-- (5) 講師 -->
+<section class="sec cream">
+  <div class="wrap">
+    <h2>オーガニックを伝える<br>私たち自身が、<br>まず学ぶ理由</h2>
+    <img class="stage" src="img/stage.jpg" alt="登壇して話すレムケなつこ" width="1100" height="918" loading="lazy">
+    <p data-bx>こんにちは。レムケなつこです。</p>
+    <p data-bx>ドイツでオーガニックの教育に携わっています。</p>
+    <p data-bx>これまで、オーガニックに関わる企業や事業者の方々を見てきました。</p>
+    <p data-bx>その中で感じてきたのは、<span class="hl">まず自分自身が知ることの大切さ</span>です。</p>
+    <p data-bx>あなたも、オーガニックの価値をお客さまや生徒さんに伝えたいと思っているかもしれません。</p>
+    <p data-bx>相手が理解できる言葉で、その価値を説明したいという思いもあるかもしれません。</p>
+    <p data-bx>そうした思いを持つあなたに、オーガニックの原理から学ぶ機会をつくりました。</p>
+    <p data-bx>あなたの説明を通じて、お客さまが商品の背景や価値を知る。</p>
+    <p data-bx>その商品を本当に欲しいと思う人もいるでしょう。</p>
+    <p data-bx>あなたの活動を応援したいと思う人もいるでしょう。</p>
+    <p data-bx><b>事業をしていく上で、こんなご縁が広がっていくことってとても嬉しいことですよね。</b></p>
+    <p class="root">そのすべての土台に<br>あるのが、<br><span class="nw">教育なんですよね。</span></p>
+    <p data-bx>私たち事業者は、社会に影響力を持っています。</p>
+    <p data-bx>私たちが何を学び、何を伝えるかは、<span class="hl">食と農の未来</span>にも関わることです。</p>
+    <p data-bx>食と農を未来につないでいくことを、誰かに任せきりにしたくはありません。</p>
+    <div class="vision">
+      <p data-bx><b>事業者が、どんな社会をつくりたいのかという思いでつながることを、私は大切にしています。</b></p>
+      <p data-bx>事業者同士で対話を続けながら、私も共に社会を動かしていきたいです。</p>
+    </div>
+
+    <div class="profile">
+      <h3>講師プロフィール</h3>
+      <p class="pname">レムケなつこ</p>
+      <p class="prole">ドイツ在住17年・<span class="nw">オーガニック教育の</span>専門家</p>
+      <ul>
+        <li><span class="dot">・</span><span data-bx>慶應義塾大学経済学部卒業</span></li>
+        <li><span class="dot">・</span><span data-bx>JICA青年海外協力隊（ボリビア）</span></li>
+        <li><span class="dot">・</span><span data-bx>JICA専門家（メキシコ）</span></li>
+        <li><span class="dot">・</span><span data-bx>ドイツ政府給付型奨学金<br>（DAAD）を受給</span></li>
+        <li><span class="dot">・</span><span data-bx>ホーヘンハイム大学大学院・農学部で有機農業を専攻し、<b>修士号を取得</b></span></li>
+        <li><span class="dot">・</span><span data-bx>IFOAM – Organics Internationalのリーダーシップ研修に選出<span class="nw">（2018〜2019年）</span></span></li>
+        <li><span class="dot">・</span><span data-bx>2019年、Institut für Organic Business GmbHを設立</span></li>
+        <li><span class="dot">・</span><span data-bx>著書『社会のために<br>生きたいあなたへ<br> <span class="nw">オーガニック入門書』</span><span class="nw">（2024年）</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- (6) 講座の中身 -->
+<section class="sec">
+  <div class="wrap">
+    <h2>オーガニックの原理から<br>社会との関わりまで、<br>基礎から学べる全21講座</h2>
+    <p class="center" data-bx>オーガニック専門家コースは、全3章で構成されています。</p>
+    <p class="nums">全<em>147本</em>の動画があり、<br>合計視聴時間は<br><em>約19時間10分</em>です。</p>
+    <table class="tbl total">
+      <thead><tr><th scope="col">章</th><th scope="col">講座</th><th scope="col">動画本数</th><th scope="col">視聴時間</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">第1章</th><td>講座1〜5</td><td>37本</td><td>約4時間51分</td></tr>
+        <tr><th scope="row">第2章</th><td>講座6〜12</td><td>51本</td><td>約6時間22分</td></tr>
+        <tr><th scope="row">第3章</th><td>講座13〜21</td><td>59本</td><td>約7時間57分</td></tr>
+        <tr class="sum"><th scope="row">合計</th><td>全21講座</td><td>147本</td><td>約19時間10分</td></tr>
+      </tbody>
+    </table>
+    <p class="center" style="margin:30px 0 18px" data-bx>講座の内容は、以下の一覧をご覧ください。</p>
+
+    <div class="chapter">
+      <div class="ch-head"><h3><span class="nw">オーガニック専門家コース：</span><span class="nw">第1章</span></h3><p class="range">講座1〜5</p></div>
+      <ol>
+        <li><span class="n">1</span><span class="t"><b data-bx>有機農業の原理</b><small>（6本）</small></span></li>
+        <li><span class="n">2</span><span class="t"><b data-bx>オーガニック製品は<span class="nw">どう作られるのか</span><span class="nw">《前半》</span></b><small>（7本）</small></span></li>
+        <li><span class="n">3</span><span class="t"><b data-bx>有害化学物質</b><small>（10本）</small></span></li>
+        <li><span class="n">4</span><span class="t"><b data-bx>世界に存在する<br>オーガニック商品を知る</b><small>（6本）</small></span></li>
+        <li><span class="n">5</span><span class="t"><b data-bx>オーガニックコスメとは<span class="nw">《基礎》</span></b><small>（8本）</small></span></li>
+      </ol>
+    </div>
+
+    <div class="chapter">
+      <div class="ch-head"><h3><span class="nw">オーガニック専門家コース：</span><span class="nw">第2章</span></h3><p class="range">講座6〜12</p></div>
+      <ol>
+        <li><span class="n">6</span><span class="t"><b data-bx>オーガニック製品は<span class="nw">どう作られるのか</span><span class="nw">《後半》</span></b><small>（6本）</small></span></li>
+        <li><span class="n">7</span><span class="t"><b data-bx>オーガニック認証①<br><span class="nw">（食品・繊維・</span><span class="nw">ホテル認証）</span></b><small>（8本）</small></span></li>
+        <li><span class="n">8</span><span class="t"><b data-bx>オーガニック認証②<span class="nw">（コスメ認証）</span></b><small>（8本）</small></span></li>
+        <li><span class="n">9</span><span class="t"><b data-bx>オーガニックと栄養素</b><small>（6本）</small></span></li>
+        <li><span class="n">10</span><span class="t"><b data-bx>オーガニックと疾病予防</b><small>（7本）</small></span></li>
+        <li><span class="n">11</span><span class="t"><b data-bx>オーガニックと<span class="nw">遺伝子組み換え・</span><span class="nw">ゲノム編集</span></b><small>（6本）</small></span></li>
+        <li><span class="n">12</span><span class="t"><b data-bx>オーガニックコスメ<br>海外・国内市場とトレンド</b><small>（10本）</small></span></li>
+      </ol>
+    </div>
+
+    <div class="chapter">
+      <div class="ch-head"><h3><span class="nw">オーガニック専門家コース：</span><span class="nw">第3章</span></h3><p class="range">講座13〜21</p></div>
+      <ol>
+        <li><span class="n">13</span><span class="t"><b data-bx>オーガニックとSDGs</b><small>（6本）</small></span></li>
+        <li><span class="n">14</span><span class="t"><b data-bx>オーガニックと環境</b><small>（10本）</small></span></li>
+        <li><span class="n">15</span><span class="t"><b data-bx>オーガニックと<span class="nw">エシカル生産・消費</span></b><small>（7本）</small></span></li>
+        <li><span class="n">16</span><span class="t"><b data-bx>オーガニック研究</b><small>（4本）</small></span></li>
+        <li><span class="n">17</span><span class="t"><b data-bx>みんなの問いに<span class="nw">答えられる</span><br>専門家になる！</b><small>（9本）</small></span></li>
+        <li><span class="n">18</span><span class="t"><b data-bx>トゥルーコスト<span class="nw">アカウンティング</span></b><small>（4本）</small></span></li>
+        <li><span class="n">19</span><span class="t"><b data-bx>バイオダイナミック農法</b><small>（5本）</small></span></li>
+        <li><span class="n">20</span><span class="t"><b data-bx>世界のオーガニック統計データ</b><small>（6本）</small></span></li>
+        <li><span class="n">21</span><span class="t"><b data-bx>オーガニック学校給食ムーブメント</b><small>（8本）</small></span></li>
+      </ol>
+    </div>
+
+    <h3 class="sub-h">学び方</h3>
+    <table class="tbl kv">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">提供会社</th><td data-bx>Institut für Organic Business GmbH（IOB）</td></tr>
+        <tr><th scope="row">学習方法</th><td data-bx>オンライン動画講座</td></tr>
+        <tr><th scope="row">提供方法</th><td data-bx>受講生ポータルに、メールアドレスと6桁の確認コードでログインして動画を視聴します。</td></tr>
+        <tr><th scope="row">資料</th><td data-bx>各章のPDF資料</td></tr>
+        <tr><th scope="row">学習期間の目安</th><td data-bx><b>1年間</b></td></tr>
+        <tr><th scope="row">動画視聴期間</th><td data-bx><span class="hl">入学から2年間。</span>期間中は何度でも視聴可能</td></tr>
+        <tr><th scope="row">オンラインサロン</th><td data-bx>動画視聴期間中、講座内容や事業などについて質問を書き込めます。</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub-h">資格試験</h3>
+    <p data-bx>コースを修了した方は、資格試験にお申し込みいただけます。</p>
+    <table class="tbl kv">
+      <thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">認定資格</th><td data-bx>ドイツIOB認定<span class="nw">オーガニック</span><span class="nw">専門家資格</span><br>（IOBの民間資格）</td></tr>
+        <tr><th scope="row">受験資格</th><td data-bx>オーガニック専門家<br>コースを修了した方</td></tr>
+        <tr><th scope="row">試験実施予定</th><td data-bx>2027年4月に資格試験を実施する予定です。</td></tr>
+        <tr><th scope="row">受験方法</th><td data-bx>申込制。お申し込みいただいた方に受験のご案内をお送りします。</td></tr>
+        <tr><th scope="row">試験形式</th><td data-bx>選択式35問・記述1問</td></tr>
+        <tr><th scope="row">受験料</th><td data-bx>日本：5,500円（税込）／<br>欧州：35ユーロ。<br>受講料とは別にかかります。</td></tr>
+        <tr><th scope="row">合格後の資格認定</th><td data-bx>認定番号を発行し、資格証明書（PDF）をお送りします。</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- (7) 受講料と支払い方法 -->
+<section class="sec cream" id="price">
+  <div class="wrap">
+    <h2>受講料と<br>2つのお支払い方法</h2>
+    <div class="pricebox">
+      <p class="co">Institut für Organic Business GmbH（IOB）</p>
+      <p class="cname">オーガニック専門家コース</p>
+      <p class="price">受講料：<span class="amt">440,000円<small>（税込）</small></span></p>
+    </div>
+
+    <h3 class="label-h">受講料に含まれる内容</h3>
+    <ul class="checks">
+      <li><span class="dot" hidden>・</span>全21講座のオンライン動画講座</li>
+      <li><span class="dot" hidden>・</span>各章のPDF資料</li>
+      <li><span class="dot" hidden>・</span>入学から2年間の動画視聴</li>
+      <li data-bx><span class="dot" hidden>・</span>動画視聴期間中の<br>オンラインサロンの利用</li>
+    </ul>
+    <p class="methods-lead">お支払い方法は、<br><span class="nw">クレジットカード分割払い</span>と<br><span class="nw">銀行振込の2種類です。</span></p>
+
+    <div class="terms">
+      <h3 class="label-h">お申し込みの前に<br>ご確認いただきたいこと</h3>
+      <ul>
+        <li><span class="dot">・</span><span data-bx>ご注文の確定から<b>3日以内</b>にお支払いがない場合は、自動でキャンセルとなります。</span></li>
+        <li><span class="dot">・</span><span data-bx>受講を申し込まれた方のご都合による<b>返品・返金はできません。</b></span></li>
+        <li><span class="dot">・</span><span data-bx>分割手数料および振込手数料は、受講を申し込まれた方のご負担となります。</span></li>
+        <li><span class="dot">・</span><span data-bx>分割手数料の額は、ご利用のカード会社にご確認ください。</span></li>
+        <li><span class="dot">・</span><span data-bx>入金の確認後、受講のご案内をすぐにお送りします。</span></li>
+        <li><span class="dot">・</span><span data-bx>資格試験の受験料は、受講料とは別にかかります。</span></li>
+      </ul>
+    </div>
+    <p data-bx>講座内容、動画視聴期間、上記のお申し込み条件をご確認ください。</p>
+    <p data-bx>そのうえで、ご自身に合う<span class="hl">お支払い方法を1つ</span>お選びください。</p>
+
+    <div id="methods">
+      <div class="pay">
+        <h3>クレジットカード分割払い</h3>
+        <div class="body">
+          <h4>お支払い回数</h4>
+          <p data-bx>当社では、<b>12回払いと24回払い</b>をご案内しています。</p>
+          <p data-bx>分割回数は、インフォカートの決済画面でお選びください。</p>
+          <p data-bx>決済画面には、ほかの分割回数も表示される場合があります。</p>
+          <h4>お支払い方法</h4>
+          <p data-bx>インフォカートの<span class="nw">決済サービス</span>を利用します。</p>
+          <p data-bx>分割払いには、VISAとMastercardをご利用いただけます。</p>
+          <p data-bx>JCBでは分割払いをご利用いただけません。</p>
+          <p data-bx>カードによっては、分割払いをご利用いただけない場合があります。</p>
+          <a class="btn" href="#" data-cta="card" data-pay><span class="nw">クレジットカード</span><span class="nw">分割払いで</span><span class="nw">申し込む</span></a>
+        </div>
+      </div>
+      <div class="pay">
+        <h3>銀行振込</h3>
+        <div class="body">
+          <h4>お支払い回数</h4>
+          <p data-bx><b>一括払いのみ</b>となります。</p>
+          <h4>お支払い方法</h4>
+          <p data-bx>受講料を銀行振込でお支払いいただきます。</p>
+          <p data-bx>お振込先は、お申し込み後にメールでお送りします。</p>
+          <a class="btn" href="#" data-cta="bank" data-pay>銀行振込で申し込む</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- (8) よくある質問 -->
+<section class="sec">
+  <div class="wrap">
+    <h2>学習時間・質問方法・<br>費用について</h2>
+    <div class="faq">
+      <h3><span class="qm">Q．</span><span data-bx>仕事をしながら学べますか？</span></h3>
+      <div class="a">
+        <p data-bx>本コースは、<span class="hl">1年間で学び進める設計</span>です。</p>
+        <p data-bx>動画は入学から2年間、繰り返し視聴できます。</p>
+        <p data-bx>動画1本あたりの平均視聴時間は約8分です。</p>
+        <p data-bx>30分を超える動画もあります。</p>
+        <p data-bx>動画の視聴時間を12か月で割ると、月に<span class="nw">約1時間36分</span>となります。</p>
+        <p data-bx>復習などの時間は含まれていません。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <h3><span class="qm">Q．</span><span data-bx>学習中に生まれた疑問を書き込める場所はありますか？</span></h3>
+      <div class="a">
+        <p data-bx>動画の視聴期間中は、オンラインサロンに質問を書き込むことができます。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <h3><span class="qm">Q．</span><span data-bx>受講料のほかに費用はかかりますか？</span></h3>
+      <div class="a">
+        <p data-bx>お支払い方法に応じた手数料がかかります。</p>
+        <p data-bx>また、資格試験を受ける場合は、別途受験料がかかります。</p>
+        <p data-bx>手数料は<span class="nw">「お申し込みの</span><span class="nw">前にご確認</span><span class="nw">いただきたいこと」</span>をご覧ください。</p>
+        <p data-bx>受験料は<span class="nw">「資格試験」の</span>表をご覧ください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 結び -->
+<section class="sec closing">
+  <div class="wrap">
+    <h2>次にお客さまから<br>聞かれたとき、<br>自分の言葉で<br>答えるために</h2>
+    <p data-bx>オーガニックについて、お客さまから質問を受ける。</p>
+    <p data-bx>そのときに、あなたが根拠をもって、<br><span class="hl-dark nw">自分の言葉で答える。</span></p>
+    <p data-bx>オーガニック専門家コースは、そのための知識を学ぶ講座です。</p>
+    <p data-bx>私は、教育を土台に、お客さまや仲間とのご縁が広がっていく循環をつくりたいと考えています。</p>
+    <p data-bx>その思いで、このスクールを運営しています。</p>
+    <p class="sign">レムケなつこ</p>
+    <div class="final">
+      <p class="cname">オーガニック専門家コース</p>
+      <p class="price">受講料：<span class="amt">440,000円<small>（税込）</small></span></p>
+      <p><span class="nw">クレジットカード</span><span class="nw">分割払い、</span><span class="nw">または銀行振込。</span></p>
+      <p data-bx>2つのお支払い方法から、<br>ご自身に合う方法を<span class="nw">1つ</span><span class="nw">お選びください。</span></p>
+      <a class="btn" href="#methods" data-cta="bottom">支払い方法を選ぶ</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 特定商取引法に基づく表記 -->
+<footer class="legal" id="law">
+  <div class="wrap">
+    <h2>特定商取引法に基づく表記</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">販売者名</th><td>Institut für Organic Business GmbH<br>（オーガニックビジネス研究所／IOB）<br>代表：<span class="nw">レムケなつこ</span></td></tr>
+        <tr><th scope="row">所在地</th><td><span class="blank">〈町名・番地〉</span>, 88171 Weiler-Simmerberg, Germany</td></tr>
+        <tr><th scope="row">運営統括責任者</th><td>レムケなつこ</td></tr>
+        <tr><th scope="row">電話番号</th><td><span class="blank">〈連絡がつく番号〉</span></td></tr>
+        <tr><th scope="row">メールアドレス</th><td>hi@iob.bio</td></tr>
+        <tr><th scope="row">販売URL</th><td>このページのURL</td></tr>
+        <tr><th scope="row">販売価格</th><td>440,000円（税込）</td></tr>
+        <tr><th scope="row">お支払い方法</th><td data-bx>クレジットカード分割払い（インフォカート決済）／銀行振込（一括払い）</td></tr>
+        <tr><th scope="row">商品代金以外の必要金額</th><td data-bx>クレジットカード分割払いの分割手数料／銀行振込の振込手数料／資格試験を受ける場合の受験料（日本5,500円・税込、欧州35ユーロ）</td></tr>
+        <tr><th scope="row">お申し込みの有効期限</th><td data-bx>ご注文の確定から3日以内にお支払いください。3日以内にお支払いがない場合は、自動的にキャンセルとなります。</td></tr>
+        <tr><th scope="row">提供時期</th><td data-bx>決済の確認後すぐに、登録メールアドレス宛に<span class="nw">受講方法を</span>ご案内いたします。</td></tr>
+        <tr><th scope="row">提供方法</th><td data-bx>受講生ポータル（iob.bio/schoolcourses）で動画を視聴。メールアドレスと6桁の確認コードでログインする。受講のご案内はメールでお送りします。</td></tr>
+        <tr><th scope="row">返品・不良品について</th><td data-bx>購入者様の都合による返品・返金には応じることができません。不良品については、新しいものと交換させていただきます。</td></tr>
+        <tr><th scope="row">注意書き</th><td data-bx>本商品に示された表現や再現性には個人差があり、必ずしも利益や効果を保証したものではございません。</td></tr>
+      </tbody>
+    </table>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 支払いボタン：決済リンクは入れていない。押しても移動しない
+  [].slice.call(document.querySelectorAll("[data-pay]")).forEach(function(a){
+    a.addEventListener("click", function(e){ e.preventDefault(); });
+  });
+
+  // 計測（PV・?src=・ボタン別・スクロールの深さ）。TRACK_URL が空のあいだは何も送らない。
+  // 個人が分かる情報は扱わない（訪問者IDはランダム文字）。?src=me は自分の確認（集計から外す）。
+  var TRACK_URL = "";
+  var SRC = (function(){
+    var s = (new URLSearchParams(location.search).get("src") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 20);
+    try { if (s) sessionStorage.setItem("oslp_src", s); else s = sessionStorage.getItem("oslp_src") || ""; } catch (e) {}
+    return s || "direct";
+  })();
+  var LAST_CTA = (function(){ try { return sessionStorage.getItem("oslp_cta") || ""; } catch (e) { return ""; } })();
+  var VID = "";
+  function visitorId(){
+    if (VID) return VID;
+    try { VID = localStorage.getItem("oslp_vid") || ""; if (!VID) { VID = Math.random().toString(36).slice(2, 10); localStorage.setItem("oslp_vid", VID); } } catch (e) {}
+    return VID;
+  }
+  function track(ev){
+    if (!TRACK_URL) return;
+    try {
+      var ref = ""; try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+      var d = { ev: ev, src: SRC, vid: visitorId(), cta: LAST_CTA, dev: (window.innerWidth < 768 ? "sp" : "pc"), ref: ref };
+      fetch(TRACK_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "application/x-www-form-urlencoded;charset=utf-8" }, body: new URLSearchParams({ payload: JSON.stringify(d) }) });
+    } catch (e) {}
+  }
+  track("view");
+  [].slice.call(document.querySelectorAll("[data-cta]")).forEach(function(a){
+    a.addEventListener("click", function(){ LAST_CTA = a.getAttribute("data-cta"); try { sessionStorage.setItem("oslp_cta", LAST_CTA); } catch (e) {} track("cta"); });
+  });
+  var marks = [25, 50, 75, 90], done = {};
+  window.addEventListener("scroll", function(){
+    var r = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight * 100;
+    marks.forEach(function(m){ if (!done[m] && r >= m) { done[m] = true; track("scroll" + m); } });
+  }, { passive: true });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/budoux@0.7.0/bundle/budoux-ja.min.js"></script>
+<script>
+// 語の途中で折れないように、本文を文節ごとに折り返す（BudouX）。flex/grid の要素は包まない
+(function(){
+  function apply(){
+    if (!window.customElements || !customElements.get("budoux-ja")) return;
+    [].slice.call(document.querySelectorAll("[data-bx]")).forEach(function(el){
+      var d = getComputedStyle(el).display;
+      if (d === "flex" || d === "grid") return;
+      var w = document.createElement("budoux-ja");
+      while (el.firstChild) w.appendChild(el.firstChild);
+      el.appendChild(w);
+    });
+  }
+  apply();
+})();
+</script>
+</body>
+</html>
