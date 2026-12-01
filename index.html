@@ -115,6 +115,31 @@ table{width:100%;border-collapse:collapse}
 .person .src{margin:14px 0 0 !important}
 .disclaimer{font-size:12.5px !important;color:var(--ink-soft);line-height:1.8;margin:0 !important}
 
+/* 写真 */
+figure{margin:0}
+figure img{width:100%;height:auto;border-radius:14px}
+figcaption{font-size:12.5px;line-height:1.7;color:var(--ink-soft);text-align:center;margin-top:6px}
+.photo{margin:4px 0 24px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px;margin:0 0 18px}
+.gallery img{aspect-ratio:4/3;object-fit:cover}
+.gallery .wide{grid-column:1/-1}
+.person .face{width:100%;height:auto;border-radius:12px;margin-top:16px}
+.vlist{list-style:none;margin:0 0 18px}
+.vlist li{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 18px}
+.vlist img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.vlist .tx{padding:12px 16px 14px}
+.vlist .vn{font-weight:700;margin:0;line-height:1.7}
+.vlist .vr{font-size:12.5px;line-height:1.7;color:var(--ink-soft);margin:0 0 8px}
+.vlist blockquote{border-top:1px dashed var(--line);padding-top:8px;font-size:15px;line-height:1.9}
+.notes{font-size:12.5px;line-height:1.8;color:var(--ink-soft)}
+.sec .notes p,.sec p.notes{margin:0 0 .5em}
+.chance{border:2px dashed var(--o);border-radius:16px;background:#fff;padding:18px 16px 12px;margin:26px 0 0}
+.chance h3{font-size:16.5px;text-align:center;margin-bottom:10px}
+.chance p{font-size:14.5px;line-height:1.85;margin:0 0 .7em}
+.chance ul{list-style:none}
+.chance li{display:flex;gap:4px;border-top:1px dotted #cdbfa6;padding:9px 0;font-size:14.5px;line-height:1.8}
+.chance li span:last-child{flex:1;min-width:0}
+
 /* 講師 */
 .stage{width:100%;height:auto;aspect-ratio:1100/918;object-fit:cover;border-radius:16px;margin:0 0 28px}
 .root{background:var(--dark);color:#fff;border-radius:16px;padding:26px 14px;margin:30px 0;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:19px;line-height:1.9;text-align:center}
@@ -268,6 +293,7 @@ table{width:100%;border-collapse:collapse}
       <div class="lec"><p class="name">講座17「みんなの問いに<span class="nw">答えられる</span><span class="nw">専門家になる！」</span></p></div>
       <p data-bx>講師のレムケなつこが、学校や法人、団体でオーガニックについて教える中で、よく受けた質問があります。</p>
       <p data-bx>講座後のアンケートで、面白かったという声が多かった話題もあります。</p>
+      <figure class="photo"><img src="img/talk_up.jpg" alt="講座で話すレムケなつこ" width="1010" height="760" loading="lazy"></figure>
       <p data-bx>講座17では、そうした話題から選んだ<b>7つのテーマ</b>を扱います。</p>
       <p data-bx>その中には、次のような問いがあります。</p>
       <ul class="qs">
@@ -352,6 +378,7 @@ table{width:100%;border-collapse:collapse}
     <article class="person">
       <header><h3>川田むつみさん</h3><p>オーガニックスーパー経営・取締役</p></header>
       <div class="body">
+        <img class="face" src="img/yt_y01.jpg" alt="川田むつみさんの対談動画" width="960" height="540" loading="lazy">
         <h4>受講前を振り返って</h4>
         <blockquote data-bx>「お客様から「オーガニックって何ですか？」と尋ねられるたびに、<br>自信を持って答えることができず、<br>自分の無知さに直面…。」</blockquote>
         <blockquote data-bx>「ネットや図書館を駆け回っても、<br>満足のいく答えは見つからず」</blockquote>
@@ -378,6 +405,7 @@ table{width:100%;border-collapse:collapse}
     <article class="person">
       <header><h3>古谷栄樹さん</h3><p data-bx>愛媛で農業を営み、大阪で販売する生産者</p></header>
       <div class="body">
+        <img class="face" src="img/yt_y04.jpg" alt="古谷栄樹さんの対談動画" width="960" height="540" loading="lazy">
         <p class="say" style="margin-top:14px" data-bx>自然農なのか有機なのか、その違いは何かと、お客さまから質問を受けていました。</p>
         <h4>受講前を振り返って</h4>
         <blockquote data-bx>「明確に自分の中で答えがなかった。<br>何と答えたらいいのかなというところを悩んでた」</blockquote>
@@ -392,6 +420,52 @@ table{width:100%;border-collapse:collapse}
     </article>
 
     <p class="disclaimer" data-bx>本商品に示された表現や再現性には個人差があり、必ずしも利益や効果を保証したものではございません。</p>
+  </div>
+</section>
+
+<!-- (4-2) 受講生の声の一覧 -->
+<section class="sec cream" data-voices>
+  <div class="wrap">
+    <h2>オーガニックを学んだ<br>受講生の言葉</h2>
+    <p data-bx>オーガニック専門家コースを受講した方々は、学びをどのように受け止めたのでしょうか。</p>
+    <p data-bx>受講生ご本人の言葉をご紹介します。</p>
+    <ul class="vlist">
+      <li><img src="img/yt_murata.jpg" alt="村田枝里さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">村田枝里さん</p><p class="vr" data-bx>生産者（ワインぶどう・野菜・家畜）／飲食・料理教室</p><blockquote data-bx>「知識があるってことは、たくさんの選択肢の中から自分の人生を決めていける」</blockquote></div></li>
+      <li><img src="img/yt_y10.jpg" alt="久松麻紀さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">久松麻紀さん</p><p class="vr" data-bx>メーカー/商品開発（野生植物原料の健康食品・会社代表）</p><blockquote data-bx>「オーガニックっていう考え方とセットで商品の説明ができるので…しっかりとやっぱりもう自信を持ってお話できる」</blockquote></div></li>
+      <li><img src="img/yt_y03.jpg" alt="田中優介さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">田中優介さん</p><p class="vr" data-bx>生産者（自然農の米づくり・農業法人を設立中）／経営コンサル</p><blockquote data-bx>「だからこの選択をしたんだっていうことが説明できるようになったてのはすごい大きな成果だと思ってます」</blockquote></div></li>
+      <li><img src="img/yt_y13.jpg" alt="ビルケルト恵さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">ビルケルト恵さん</p><p class="vr" data-bx>講師（ドイツで味噌づくり講座）＋メーカー/商品開発</p><blockquote data-bx>「資格を得たことでさらにもっとこう飛躍的にあのドイツでも日本でも仕事ができる場所が広がった」</blockquote></div></li>
+      <li><img src="img/yt_y08.jpg" alt="野田寿美子さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">野田寿美子さん</p><p class="vr" data-bx>小売・飲食（オフィス街のオーガニック店）／美容・健康の経営者</p><blockquote data-bx>「専門家コースを受けてなかったらお店は絶対してなかったですね」</blockquote></div></li>
+      <li><img src="img/yt_y09.jpg" alt="柳田夕希さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">柳田夕希さん</p><p class="vr" data-bx>メーカー/商品開発（フルオーガニックの酵素ドリンク）／ピラティス講師</p><blockquote data-bx>「入ってなかったら本当にビジネスも成り立たないですし」</blockquote></div></li>
+      <li><img src="img/yt_y05.jpg" alt="上鶴恵子さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">上鶴恵子さん</p><p class="vr" data-bx>小売（自然食品店）／講師</p><blockquote data-bx>「ちゃんと伝えればこんなに理解者が増えるんだっていうことだった」</blockquote></div></li>
+      <li><img src="img/yt_y02.jpg" alt="猿田一生さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">猿田一生さん</p><p class="vr" data-bx>美容室オーナー・日本サステナブルサロン協会 代表理事</p><blockquote data-bx>「「ずっと、こんなサロンを探していた」と涙するお客様の姿を見たりしたときには、努力が報われたと感じました。」</blockquote></div></li>
+      <li><img src="img/yt_y07.jpg" alt="山田愛実さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">山田愛実さん</p><p class="vr" data-bx>小売・飲食（オーガニックサロン＋スーパーカフェ）／講師</p><blockquote data-bx>「その苦手意識が外れてなんか手放せてなんかもうそこに飛び込んだらなんか解放された感があった」</blockquote></div></li>
+      <li><img src="img/yt_y06.jpg" alt="森奈央さんの対談動画" width="960" height="540" loading="lazy"><div class="tx"><p class="vn">森奈央さん</p><p class="vr" data-bx>小売（量り売りのオーガニック店）／講師</p><blockquote data-bx>「あ、私も何かできることで協力をしたいですっていうことでお声をいただいてます」</blockquote></div></li>
+    </ul>
+    <div class="notes">
+      <p data-bx>※猿田さんの言葉は著書に掲載された体験談から、その他の受講生の言葉は対談動画から抜粋しています。</p>
+      <p data-bx>※受講による感じ方や変化の大きさには個人差があります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- (4-3) 写真 -->
+<section class="sec">
+  <div class="wrap">
+    <h2>講座と受講生の<br>活動風景</h2>
+    <p data-bx>講座、共同学習会、視察ツアー、受講生が主催するイベントの様子をご紹介します。</p>
+    <div class="gallery">
+      <figure class="wide"><img src="img/p_hakodate2025_group.jpg" alt="2025年10月 函館オーガニックイベント（スクール生主催）" width="1400" height="933" loading="lazy"><figcaption data-bx>2025年10月 函館オーガニックイベント（スクール生主催）</figcaption></figure>
+      <figure class="wide"><img src="img/hall_audience.jpg" alt="2024年10月 奈良オーガニック給食サミット（スクール生主催）" width="698" height="540" loading="lazy"><figcaption data-bx>2024年10月 奈良オーガニック給食サミット（スクール生主催）</figcaption></figure>
+      <figure class="wide"><img src="img/p_online_class.jpg" alt="オーガニック専門家コース - ZOOM共同学習会" width="1279" height="822" loading="lazy"><figcaption data-bx>オーガニック専門家コース - ZOOM共同学習会</figcaption></figure>
+      <figure><img src="img/p_hokkaido2024.jpg" alt="北海道の麦畑での集合写真" width="1000" height="750" loading="lazy"><figcaption data-bx>2024年 北海道視察ツアー</figcaption></figure>
+      <figure><img src="img/tour_2026_tannerhof_2.jpg" alt="2026年 ドイツビオホテルツアー" width="1600" height="1200" loading="lazy"><figcaption data-bx>2026年 ドイツビオホテルツアー</figcaption></figure>
+      <figure><img src="img/p_gardentalk.jpg" alt="畑の前で話を聞く仲間たち" width="1000" height="749" loading="lazy"><figcaption data-bx>畑の前で話を聞く仲間たち</figcaption></figure>
+      <figure><img src="img/p_barnclass.jpg" alt="ドイツの納屋で学ぶ講座の様子" width="1200" height="900" loading="lazy"><figcaption data-bx>ドイツの納屋で学ぶ講座の様子</figcaption></figure>
+      <figure><img src="img/p_workshop.jpg" alt="仲間と一緒に手を動かすワークショップ" width="1200" height="900" loading="lazy"><figcaption data-bx>仲間と一緒に手を動かすワークショップ</figcaption></figure>
+      <figure><img src="img/pair_2019_jp.jpg" alt="日本のツアーの集合写真" width="1600" height="1066" loading="lazy"><figcaption data-bx>日本のツアーの集合写真</figcaption></figure>
+      <figure class="wide"><img src="img/band_hokkaido2026.jpg" alt="北海道ツアーの集合写真" width="1800" height="1187" loading="lazy"><figcaption data-bx>北海道ツアーの集合写真</figcaption></figure>
+    </div>
+    <p class="notes" data-bx>※視察ツアーやイベントへの参加は、受講料に含まれていません。</p>
   </div>
 </section>
 
@@ -525,6 +599,37 @@ table{width:100%;border-collapse:collapse}
   </div>
 </section>
 
+<!-- (6-2) 受講生に提供するもの -->
+<section class="sec">
+  <div class="wrap">
+    <h2>動画講座に加え、<br>学びを続ける<span class="nw">ために</span></h2>
+    <p data-bx>オーガニックの知識を学び、日々の仕事や活動に生かしていく。</p>
+    <p data-bx>そのための学習環境として、動画講座に加え、メールレッスンとオンラインの共同学習会を提供します。</p>
+    <div class="lec">
+      <p class="name">365日のメールレッスン</p>
+      <p data-bx>2027年1月中旬から、365日のメールレッスンを開始します。</p>
+      <p data-bx>受講生は、メールを通じてレッスンを受け取れます。</p>
+    </div>
+    <div class="lec">
+      <p class="name">毎月1回のオンライン<span class="nw">共同学習会</span></p>
+      <p data-bx>2027年1月中旬から、毎月1回、1時間のオンライン共同学習会を開催します。</p>
+      <p data-bx>新しく入学される方は、1年間ご参加いただけます。</p>
+    </div>
+
+    <div class="chance">
+      <h3>審査制・招待制で<br>ご案内する機会</h3>
+      <p data-bx><b>以下の機会は、受講生全員に提供するものではありません。</b></p>
+      <p data-bx>当社は審査または招待によりご案内し、参加や紹介をお約束するものではありません。</p>
+      <ul>
+        <li><span class="dot">・</span><span data-bx>コミュニティでの人脈紹介（審査制）</span></li>
+        <li><span class="dot">・</span><span data-bx>SNS・メルマガ・ホームページでのご紹介（審査制）</span></li>
+        <li><span class="dot">・</span><span data-bx>視察・イベントへの参加（招待制）</span></li>
+        <li><span class="dot">・</span><span data-bx>登壇・トークショーの主催（審査・招待制）</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- (7) 受講料と支払い方法 -->
 <section class="sec cream" id="price">
   <div class="wrap">
@@ -541,6 +646,8 @@ table{width:100%;border-collapse:collapse}
       <li><span class="dot" hidden>・</span>各章のPDF資料</li>
       <li><span class="dot" hidden>・</span>入学から2年間の動画視聴</li>
       <li data-bx><span class="dot" hidden>・</span>動画視聴期間中の<br>オンラインサロンの利用</li>
+      <li data-bx><span class="dot" hidden>・</span>365日のメールレッスン<br>（2027年1月中旬開始）</li>
+      <li data-bx><span class="dot" hidden>・</span>オンライン共同学習会<br>（2027年1月中旬開始・毎月1回、1時間・新入学者は1年間参加可能）</li>
     </ul>
     <p class="methods-lead">お支払い方法は、<br><span class="nw">クレジットカード分割払い</span>と<br><span class="nw">銀行振込の2種類です。</span></p>
 
@@ -608,6 +715,14 @@ table{width:100%;border-collapse:collapse}
       <h3><span class="qm">Q．</span><span data-bx>学習中に生まれた疑問を書き込める場所はありますか？</span></h3>
       <div class="a">
         <p data-bx>動画の視聴期間中は、オンラインサロンに質問を書き込むことができます。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <h3><span class="qm">Q．</span><span data-bx>メールレッスンと共同学習会は、いつから始まりますか？</span></h3>
+      <div class="a">
+        <p data-bx>365日のメールレッスンとオンライン共同学習会は、2027年1月中旬から開始します。</p>
+        <p data-bx>共同学習会は毎月1回、1時間開催します。</p>
+        <p data-bx>新しく入学される方は、共同学習会に1年間ご参加いただけます。</p>
       </div>
     </div>
     <div class="faq">
